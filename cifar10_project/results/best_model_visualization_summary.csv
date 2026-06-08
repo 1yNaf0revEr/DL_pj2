@@ -1,0 +1,2 @@
+best_experiment,filters,activation,dropout,checkpoint,test_acc_recomputed,test_error_recomputed
+filters_large,"(64, 128, 256)",relu,0.5,checkpoints/filters_large_best_model.pth,0.8264,0.17359999999999998

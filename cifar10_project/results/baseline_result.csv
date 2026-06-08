@@ -1,0 +1,2 @@
+model,filters,activation,optimizer,lr,weight_decay,best_test_acc,best_test_error,parameters,training_time_seconds
+baseline,"(32,64,128)",relu,Adam,0.001,0,0.7994,0.2006,620810,275.7754807472229

@@ -1,0 +1,3 @@
+model,best_epoch,best_test_acc,best_test_error,parameters,training_time_seconds
+vgga,20,0.7885,0.21150000000000002,9750922,240.86042189598083
+vggabn,20,0.8617,0.13829999999999998,9753674,241.2756702899933
